@@ -44,4 +44,12 @@ create database wpdb;
 grant all on wpdb.* to 'wpadmin'@'localhost' identified by 'wpadmin'
 ```
 
+- mysqlから抜ける
+```
+\q
+```
 
+- mysqlを停止する
+```
+mysql-ctl stop
+```
